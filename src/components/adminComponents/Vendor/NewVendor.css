@@ -1,0 +1,141 @@
+/* Modal backdrop */
+.ModalBackdrop{
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    padding: 1rem;
+
+    /* blur whatever is behind this overlay (modern browsers) */
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+
+    /* smooth show/hide */
+    transition: background 180ms ease;
+}
+
+/* Modal container: entry/exit animations */
+@keyframes zoomIn {
+  from { transform: translateY(18px) scale(0.96); opacity: 0; }
+  to   { transform: translateY(0) scale(1);    opacity: 1; }
+}
+@keyframes zoomOut {
+  from { transform: translateY(0) scale(1);    opacity: 1; }
+  to   { transform: translateY(10px) scale(0.96); opacity: 0; }
+}
+
+.ModalContainer{
+    position: relative;
+    background: #fff;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 520px;
+    padding: 1.5rem;
+    box-shadow: 0 12px 36px rgba(0,0,0,0.18);
+    box-sizing: border-box;
+
+    /* play open animation */
+    animation: zoomIn 260ms cubic-bezier(.2,.9,.2,1) both;
+    transform-origin: center;
+}
+
+/* closing state flips to zoomOut */
+.ModalContainer.closing{
+    animation: zoomOut 200ms cubic-bezier(.4,.0,.2,1) both;
+}
+
+/* Close button */
+.closeButton{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: transparent;
+    border: none;
+    font-size: 1.05rem;
+    cursor: pointer;
+    color: #333;
+}
+
+/* Title area */
+.title{
+    margin-bottom: 0.25rem;
+}
+
+/* Body / form */
+.body form{
+    margin-top: 0.5rem;
+}
+
+.body label{
+    display: block;
+    margin: 0.6rem 0 0.25rem;
+    font-weight: 600;
+    color: #333;
+}
+
+.body input[type="text"],
+.body input[type="email"]{
+    width: 100%;
+    padding: 0.5rem 0.6rem;
+    border: 1px solid #d0d0d0;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 0.95rem;
+}
+
+.body input:focus{
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59,130,246,0.12);
+}
+
+/* Footer / buttons */
+.footer{
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.submitBtn,
+.cancelBtn{
+    padding: 0.5rem 0.9rem;
+    border-radius: 4px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.submitBtn{
+    background: #10b981;
+    color: #fff;
+    border-color: #10b981;
+}
+
+.submitBtn:hover{
+    background: #0ea36e;
+}
+
+.cancelBtn{
+    background: #f3f4f6;
+    color: #111827;
+    border-color: #e5e7eb;
+}
+
+.cancelBtn:hover{
+    background: #e9ecef;
+}
+
+/* Responsive */
+@media (max-width: 420px){
+    .ModalContainer{
+        padding: 1rem;
+    }
+    .closeButton{
+        top: 8px;
+        right: 8px;
+    }
+}

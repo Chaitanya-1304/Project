@@ -1,0 +1,35 @@
+:root {
+  --primary-color: #ff6b35;
+  --primary-dark: #e55a2b;
+  --primary-light: #ff8a65;
+  --secondary-color: #ffd23f;
+  --accent-color: #ffd23f;
+  --success-color: #10b981;
+  --light-bg: #ffffff;
+  --light-secondary: #f8fafc;
+  --light-accent: #f1f5f9;
+  --dark-text: #1e293b;
+  --gray-text: #64748b;
+  --border-color: #e2e8f0;
+  --gradient-1: linear-gradient(135deg, #ff6b35 0%, #ffd23f 100%);
+  --gradient-2: linear-gradient(135deg, #ff6b35 0%, #ffd23f 100%);
+  --gradient-3: linear-gradient(135deg, #ff8a65 0%, #ffd23f 100%);
+  --font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+* {
+  margin-top: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family);
+  overflow-x: hidden;
+  background: var(--light-bg);
+  color: var(--dark-text);
+}
+/* Add this to a global or utility CSS file */
+/* .page-content-clearance {
+  padding-top: 0px;
+} */

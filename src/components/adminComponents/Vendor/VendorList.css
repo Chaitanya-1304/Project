@@ -1,0 +1,81 @@
+/* Table styles for vendor list */
+
+.vendor-table-container {
+  margin-top: 1rem;
+  width: 100%;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color: #1f2937;
+}
+
+.vendor-error {
+  color: #b91c1c;
+  background: #fee2e2;
+  padding: 0.5rem;
+  border-radius: 6px;
+  margin-bottom: 0.5rem;
+}
+
+.vendor-empty {
+  color: #374151;
+  padding: 0.75rem;
+  background: #f8fafc;
+  border-radius: 6px;
+}
+
+/* allow horizontal scroll on small screens */
+.vendor-table-wrap {
+  overflow-x: auto;
+  border-radius: 6px;
+  border: 1px solid rgba(15,23,42,0.06);
+  background: #ffffff;
+}
+
+/* core table */
+.vendor-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 620px;
+}
+
+.vendor-table thead th {
+  text-align: left;
+  padding: 0.75rem 1rem;
+  font-weight: 700;
+  font-size: 0.9rem;
+  background: linear-gradient(180deg, #f8fafc, #ffffff);
+  border-bottom: 1px solid rgba(15,23,42,0.06);
+  color: #0f172a;
+}
+
+.vendor-table tbody td {
+  padding: 0.75rem 1rem;
+  font-size: 0.875rem;
+  border-bottom: 1px solid rgba(15,23,42,0.04);
+  vertical-align: middle;
+  color: #374151;
+}
+
+.vendor-table tbody tr:nth-child(even) {
+  background: #fbfbfb;
+}
+
+.vendor-table tbody tr:hover {
+  background: rgba(59,130,246,0.06);
+}
+
+/* small stylistic classes */
+.vendor-id { width: 20%; color:#0b5ed7; font-weight:600; }
+.vendor-name { width: 50%; }
+.vendor-email { width: 30%; color:#6b7280; font-style:normal; }
+
+/* loading state */
+.vendor-loading {
+  padding: 0.5rem;
+  color: #374151;
+}
+
+/* responsive tweaks */
+@media (max-width: 640px) {
+  .vendor-table thead th, .vendor-table tbody td { padding: 0.5rem 0.75rem; }
+  .vendor-table { min-width: 520px; }
+}

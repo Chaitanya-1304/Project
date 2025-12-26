@@ -1,0 +1,609 @@
+{
+  "equipment": [
+    {
+      "equipmentId": "EQ-MECH-2025-1001",
+      "equipmentDetails": {
+        "equipmentName": "Centrifugal Pump",
+        "category": "Mechanical",
+        "installationDate": "2025-03-15",
+        "equipmentStatus": "Under Maintenance",
+        "LifeCycleHistory": [
+          {
+            "status": "Installed",
+            "date": "2025-03-15"
+          },
+          {
+            "status": "Under Maintenance",
+            "date": "2025-12-11T08:42:28.090Z"
+          },
+          {
+            "status": "Operational",
+            "date": "2025-12-11T09:23:38.170Z"
+          },
+          {
+            "status": "Under Maintenance",
+            "date": "2025-12-11T10:17:14.971Z"
+          }
+        ]
+      },
+      "specifications": {
+        "model": "CP-500",
+        "weightKg": 250,
+        "powerKW": 15,
+        "capacity": "500 liters per minute"
+      },
+      "documents": {
+        "paymentReceipt": "payment_receipt_cp500.pdf",
+        "installationManual": "install_manual_cp500.pdf"
+      },
+      "vendorDetails": {
+        "vendorId": "VND-0002",
+        "vendorName": "Office Essentials Ltd.",
+        "contactEmail": "info@officeessentials.com"
+      },
+      "id": "e6f9",
+      "performanceMetrics": [
+        {
+          "timestamp": "2025-12-24T00:30:00.000Z",
+          "category": "Mechanical",
+          "metrics": {
+            "temperature": 80,
+            "load": 96,
+            "vibration": 7.4
+          },
+          "notes": "Check1"
+        },
+        {
+          "timestamp": "2025-12-24T01:00:00.000Z",
+          "category": "Mechanical",
+          "metrics": {
+            "temperature": 100,
+            "load": 98,
+            "vibration": 1.2
+          }
+        },
+        {
+          "timestamp": "2025-12-24T01:07:00.000Z",
+          "category": "Mechanical",
+          "metrics": {
+            "temperature": 90,
+            "load": 89,
+            "vibration": 1.2
+          }
+        }
+      ]
+    },
+    {
+      "equipmentId": "EQ-ELEC-2025-1002",
+      "equipmentDetails": {
+        "equipmentName": "Diesel Generator",
+        "category": "Electrical",
+        "installationDate": "2025-02-10",
+        "LifeCycleHistory": [
+          {
+            "status": "Installed",
+            "date": "2025-02-10"
+          },
+          {
+            "status": "Operational",
+            "date": "2025-12-11T09:21:24.804Z"
+          }
+        ],
+        "equipmentStatus": "Operational"
+      },
+      "specifications": {
+        "model": "DG-750",
+        "weightKg": 1200,
+        "powerKW": 500,
+        "capacity": "500 kVA"
+      },
+      "documents": {
+        "paymentReceipt": "payment_receipt_dg750.pdf",
+        "installationManual": "install_manual_dg750.pdf"
+      },
+      "vendorDetails": {
+        "vendorId": "VND-0001",
+        "vendorName": "Tech Supplies Co.",
+        "contactEmail": "contact@techsupplies.com"
+      },
+      "id": "43f8",
+      "performanceMetrics": [
+        {
+          "timestamp": "2025-12-24T00:30:00.000Z",
+          "category": "Electrical",
+          "metrics": {
+            "temperature": 100,
+            "load": 100
+          },
+          "notes": "Should check with temperature sensor and bolts"
+        },
+        {
+          "timestamp": "2025-12-24T00:41:00.000Z",
+          "category": "Electrical",
+          "metrics": {
+            "temperature": 100,
+            "load": 98
+          }
+        }
+      ]
+    },
+    {
+      "equipmentId": "EQ-INST-2025-1003",
+      "equipmentDetails": {
+        "equipmentName": "Pressure Transmitter",
+        "category": "Instrumentation",
+        "installationDate": "2025-01-20",
+        "LifeCycleHistory": [
+          {
+            "status": "Installed",
+            "date": "2025-01-20"
+          },
+          {
+            "status": "Under Maintenance",
+            "date": "2025-12-11T09:21:12.524Z"
+          }
+        ],
+        "equipmentStatus": "Under Maintenance"
+      },
+      "specifications": {
+        "model": "PT-300",
+        "weightKg": 5,
+        "powerKW": 0.5,
+        "capacity": "0-10 bar"
+      },
+      "documents": {
+        "paymentReceipt": "payment_receipt_pt300.pdf",
+        "installationManual": "install_manual_pt300.pdf"
+      },
+      "vendorDetails": {
+        "vendorId": "VND-0005",
+        "vendorName": "Industrial Equipment Inc.",
+        "contactEmail": "hello@industrialequip.com"
+      },
+      "id": "b5cf"
+    },
+    {
+      "equipmentId": "EQ-AUTO-2025-1004",
+      "equipmentDetails": {
+        "equipmentName": "Robotic Arm",
+        "category": "Automation",
+        "installationDate": "2025-04-05",
+        "equipmentStatus": "Installed",
+        "LifeCycleHistory": [
+          {
+            "status": "Installed",
+            "date": "2025-04-05"
+          }
+        ]
+      },
+      "specifications": {
+        "model": "RA-200",
+        "weightKg": 150,
+        "powerKW": 10,
+        "capacity": "200 units/hour"
+      },
+      "documents": {
+        "paymentReceipt": "payment_receipt_ra200.pdf",
+        "installationManual": "install_manual_ra200.pdf"
+      },
+      "vendorDetails": {
+        "vendorId": "VND-0004",
+        "vendorName": "Stationery Hub",
+        "contactEmail": "support@stationeryhub.com"
+      },
+      "id": "ff8b"
+    },
+    {
+      "equipmentId": "EQ-HTCL-2025-1005",
+      "equipmentDetails": {
+        "equipmentName": "Industrial Boiler",
+        "category": "Heating & Cooling",
+        "installationDate": "2025-03-25",
+        "equipmentStatus": "Operational",
+        "LifeCycleHistory": [
+          {
+            "status": "Installed",
+            "date": "2025-03-25"
+          },
+          {
+            "status": "Operational",
+            "date": "2025-12-11T09:41:53.275Z"
+          }
+        ]
+      },
+      "specifications": {
+        "model": "IB-100",
+        "weightKg": 3000,
+        "powerKW": 50,
+        "capacity": "10 tons per hour"
+      },
+      "documents": {
+        "paymentReceipt": "payment_receipt_ib100.pdf",
+        "installationManual": "install_manual_ib100.pdf"
+      },
+      "vendorDetails": {
+        "vendorId": "VND-0004",
+        "vendorName": "Stationery Hub",
+        "contactEmail": "support@stationeryhub.com"
+      },
+      "id": "214a"
+    },
+    {
+      "equipmentId": "EQ-SAFE-2025-1006",
+      "equipmentDetails": {
+        "equipmentName": "Fire Suppression System",
+        "category": "Safety & Utilization",
+        "installationDate": "2025-02-28",
+        "equipmentStatus": "Operational",
+        "LifeCycleHistory": [
+          {
+            "status": "Installed",
+            "date": "2025-02-28"
+          }
+        ]
+      },
+      "specifications": {
+        "model": "FSS-50",
+        "weightKg": 80,
+        "powerKW": 2,
+        "capacity": "Coverage: 50 m²"
+      },
+      "documents": {
+        "paymentReceipt": "payment_receipt_fss50.pdf",
+        "installationManual": "install_manual_fss50.pdf"
+      },
+      "vendorDetails": {
+        "vendorId": "VND-0003",
+        "vendorName": "Gadget World",
+        "contactEmail": "sales@gadgetworld.com"
+      },
+      "id": "cc70"
+    },
+    {
+      "equipmentId": "EQ-MECH-2025-1007",
+      "equipmentDetails": {
+        "equipmentName": "Conveyor Belt",
+        "category": "Mechanical",
+        "installationDate": "2025-05-01",
+        "equipmentStatus": "Operational",
+        "LifeCycleHistory": [
+          {
+            "status": "Installed",
+            "date": "2025-05-01"
+          }
+        ]
+      },
+      "specifications": {
+        "model": "CB-300",
+        "weightKg": 500,
+        "powerKW": 5,
+        "capacity": "100 kg per meter"
+      },
+      "documents": {
+        "paymentReceipt": "payment_receipt_cb300.pdf",
+        "installationManual": "install_manual_cb300.pdf"
+      },
+      "vendorDetails": {
+        "vendorId": "VND-0002",
+        "vendorName": "Office Essentials Ltd.",
+        "contactEmail": "info@officeessentials.com"
+      },
+      "id": "e948"
+    },
+    {
+      "equipmentId": "EQ-ELEC-2025-1008",
+      "equipmentDetails": {
+        "equipmentName": "Air Compressor",
+        "category": "Electrical",
+        "installationDate": "2025-06-10",
+        "equipmentStatus": "Installed",
+        "LifeCycleHistory": [
+          {
+            "status": "Installed",
+            "date": "2025-06-10"
+          }
+        ]
+      },
+      "specifications": {
+        "model": "AC-150",
+        "weightKg": 350,
+        "powerKW": 20,
+        "capacity": "200 cubic feet per minute"
+      },
+      "documents": {
+        "paymentReceipt": "payment_receipt_ac150.pdf",
+        "installationManual": "install_manual_ac150.pdf"
+      },
+      "vendorDetails": {
+        "vendorId": "VND-0009",
+        "vendorName": "Hardware Direct",
+        "contactEmail": "sales@hardwaredirect.com"
+      },
+      "id": "70a0"
+    },
+    {
+      "equipmentId": "EQ-INST-2025-1009",
+      "equipmentDetails": {
+        "equipmentName": "Temperature Sensor",
+        "category": "Instrumentation",
+        "installationDate": "2025-07-15",
+        "equipmentStatus": "Operational",
+        "LifeCycleHistory": [
+          {
+            "status": "Installed",
+            "date": "2025-07-15"
+          }
+        ]
+      },
+      "specifications": {
+        "model": "TS-80",
+        "weightKg": 2,
+        "powerKW": 0.2,
+        "capacity": "Range: -50°C to 150°C"
+      },
+      "documents": {
+        "paymentReceipt": "payment_receipt_ts80.pdf",
+        "installationManual": "install_manual_ts80.pdf"
+      },
+      "vendorDetails": {
+        "vendorId": "VND-0002",
+        "vendorName": "Office Essentials Ltd.",
+        "contactEmail": "info@officeessentials.com"
+      },
+      "id": "f5d8"
+    },
+    {
+      "equipmentId": "EQ-AUTO-2025-1010",
+      "equipmentDetails": {
+        "equipmentName": "Automated Packaging Machine",
+        "category": "Automation",
+        "installationDate": "2025-08-20",
+        "equipmentStatus": "Operational",
+        "LifeCycleHistory": [
+          {
+            "status": "Installed",
+            "date": "2025-08-20"
+          }
+        ]
+      },
+      "specifications": {
+        "model": "APM-400",
+        "weightKg": 600,
+        "powerKW": 25,
+        "capacity": "400 packs/hour"
+      },
+      "documents": {
+        "paymentReceipt": "payment_receipt_apm400.pdf",
+        "installationManual": "install_manual_apm400.pdf"
+      },
+      "vendorDetails": {
+        "vendorId": "VND-0010",
+        "vendorName": "Elite Manufacturing Supply",
+        "contactEmail": "support@elitemfgsupply.com"
+      },
+      "id": "43aa"
+    },
+    {
+      "id": "45b8",
+      "equipmentId": "EQ-AUTO-2025-1011",
+      "equipmentDetails": {
+        "equipmentName": "Laptop",
+        "category": "Automation",
+        "installationDate": "2025-12-02",
+        "equipmentStatus": "Operational",
+        "LifeCycleHistory": [
+          {
+            "status": "Installed",
+            "date": "2025-12-02"
+          }
+        ]
+      },
+      "specifications": {
+        "model": "Laptop DELL",
+        "weightKg": -3,
+        "powerKW": 20,
+        "capacity": "300"
+      },
+      "vendorDetails": {
+        "vendorId": "VND-0005",
+        "vendorName": "Industrial Equipment Inc.",
+        "contactEmail": "hello@industrialequip.com"
+      }
+    }
+  ],
+  "maintenanceTasks": [
+    {
+      "id": "dc9a",
+      "equipmentId": "EQ-MECH-2025-1001",
+      "equipmentName": "Centrifugal Pump",
+      "title": "ert",
+      "description": "ertyh",
+      "scheduledDate": "2025-12-25",
+      "priority": "Medium",
+      "status": "Cancelled",
+      "createdAt": "2025-12-24T04:32:58.896Z"
+    },
+    {
+      "id": "6d6f",
+      "equipmentId": "EQ-ELEC-2025-1002",
+      "equipmentName": "Diesel Generator",
+      "title": "oil change",
+      "description": "hey ",
+      "scheduledDate": "2025-12-25",
+      "priority": "High",
+      "status": "Completed",
+      "createdAt": "2025-12-24T05:09:49.397Z",
+      "updatedAt": "2025-12-24T05:11:12.843Z"
+    }
+  ],
+  "vendors": [
+    {
+      "vendorId": "VND-0001",
+      "vendorName": "Tech Supplies Co.",
+      "contactEmail": "contact@techsupplies.com",
+      "id": "624a"
+    },
+    {
+      "vendorId": "VND-0002",
+      "vendorName": "Office Essentials Ltd.",
+      "contactEmail": "info@officeessentials.com",
+      "id": "d0ac"
+    },
+    {
+      "vendorId": "VND-0003",
+      "vendorName": "Gadget World",
+      "contactEmail": "sales@gadgetworld.com",
+      "id": "876a"
+    },
+    {
+      "vendorId": "VND-0004",
+      "vendorName": "Stationery Hub",
+      "contactEmail": "support@stationeryhub.com",
+      "id": "c9cf"
+    },
+    {
+      "vendorId": "VND-0005",
+      "vendorName": "Industrial Equipment Inc.",
+      "contactEmail": "hello@industrialequip.com",
+      "id": "815a"
+    },
+    {
+      "vendorId": "VND-0006",
+      "vendorName": "Premium Tools Ltd.",
+      "contactEmail": "service@premiumtools.com",
+      "id": "abc7"
+    },
+    {
+      "vendorId": "VND-0007",
+      "vendorName": "Global Supplies Co.",
+      "contactEmail": "contact@globalsupplies.com",
+      "id": "d80c"
+    },
+    {
+      "vendorId": "VND-0008",
+      "vendorName": "Machinery Solutions",
+      "contactEmail": "info@machinerysolutions.com",
+      "id": "1169"
+    },
+    {
+      "vendorId": "VND-0009",
+      "vendorName": "Hardware Direct",
+      "contactEmail": "sales@hardwaredirect.com",
+      "id": "88d5"
+    },
+    {
+      "vendorId": "VND-0010",
+      "vendorName": "Elite Manufacturing Supply",
+      "contactEmail": "support@elitemfgsupply.com",
+      "id": "39ba"
+    },
+    {
+      "id": "89ee",
+      "vendorId": "VND-0011",
+      "vendorName": "XYZ Vendors",
+      "contactEmail": "xyz@gmail.com"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "4cea",
+      "equipmentId": "EQ-MECH-2025-1001",
+      "recordId": "e6f9",
+      "equipmentName": "Centrifugal Pump",
+      "category": "Mechanical",
+      "timestamp": "2025-12-24T00:30:00.000Z",
+      "severity": "critical",
+      "status": "acknowledged",
+      "metrics": {
+        "temperature": 80,
+        "load": 96,
+        "vibration": 7.4
+      },
+      "levels": {
+        "temperature": "normal",
+        "load": "warning",
+        "vibration": "critical"
+      },
+      "notes": "Check1"
+    },
+    {
+      "id": "6c46",
+      "equipmentId": "EQ-ELEC-2025-1002",
+      "recordId": "43f8",
+      "equipmentName": "Diesel Generator",
+      "category": "Electrical",
+      "timestamp": "2025-12-24T00:30:00.000Z",
+      "severity": "critical",
+      "status": "acknowledged",
+      "metrics": {
+        "temperature": 100,
+        "load": 100,
+        "vibration": null
+      },
+      "levels": {
+        "temperature": "critical",
+        "load": "warning"
+      },
+      "notes": "Should check with temperature sensor and bolts"
+    },
+    {
+      "id": "967e",
+      "equipmentId": "EQ-ELEC-2025-1002",
+      "recordId": "43f8",
+      "equipmentName": "Diesel Generator",
+      "category": "Electrical",
+      "timestamp": "2025-12-24T00:41:00.000Z",
+      "severity": "critical",
+      "status": "open",
+      "metrics": {
+        "temperature": 100,
+        "load": 98,
+        "vibration": null
+      },
+      "levels": {
+        "temperature": "critical",
+        "load": "warning"
+      }
+    },
+    {
+      "id": "d2a1",
+      "equipmentId": "EQ-MECH-2025-1001",
+      "recordId": "e6f9",
+      "equipmentName": "Centrifugal Pump",
+      "category": "Mechanical",
+      "timestamp": "2025-12-24T01:00:00.000Z",
+      "severity": "critical",
+      "status": "resolved",
+      "metrics": {
+        "temperature": 100,
+        "load": 98,
+        "vibration": 1.2
+      },
+      "levels": {
+        "temperature": "critical",
+        "load": "warning",
+        "vibration": "normal"
+      }
+    },
+    {
+      "id": "a371",
+      "equipmentId": "EQ-MECH-2025-1001",
+      "recordId": "e6f9",
+      "equipmentName": "Centrifugal Pump",
+      "category": "Mechanical",
+      "timestamp": "2025-12-24T01:07:00.000Z",
+      "severity": "warning",
+      "status": "open",
+      "metrics": {
+        "temperature": 90,
+        "load": 89,
+        "vibration": 1.2
+      },
+      "levels": {
+        "temperature": "warning",
+        "load": "normal",
+        "vibration": "normal"
+      }
+    }
+  ]
+}

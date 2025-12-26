@@ -1,0 +1,223 @@
+.user-profile {
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+  color: #333;
+  padding: 8px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.dark .user-profile {
+  color: #fff;
+}
+=======
+.user-profile {
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+  color: #333;
+  padding: 8px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.dark .user-profile {
+  color: #fff;
+}
+=======
+  font-size: 26px;
+  color: #667eea;
+  text-decoration: none;
+  padding: 0;
+>>>>>>> 0463ed275594b80282a9427434dd5d838d3e1b51
+}
+
+.user-profile:hover {
+  background: #f0f0f0;
+}
+
+.dark .user-profile:hover {
+  background: #3d4152;
+}
+
+.dropdown-menu {
+  border: none;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+  min-width: 200px;
+}
+
+.dark .dropdown-menu {
+  background: #2d3142;
+  color: #fff;
+}
+
+.dropdown-item {
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dark .dropdown-item {
+  color: #fff;
+}
+
+.dark .dropdown-item:hover {
+  background: #3d4152;
+}
+
+.dropdown-item i {
+  font-size: 16px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .admin-navbar {
+    padding: 0 15px;
+  }
+  
+  .navbar-right {
+    gap: 10px;
+  }
+  
+  .nav-icon {
+    font-size: 18px;
+    padding: 6px;
+  }
+  
+  .dropdown-panel {
+    width: 280px;
+    right: -10px;
+  }
+}
+
+@media (max-width: 576px) {
+  .admin-navbar {
+    padding: 0 10px;
+  }
+  
+  .navbar-right {
+    gap: 8px;
+  }
+  
+  .nav-icon {
+    font-size: 16px;
+    padding: 5px;
+  }
+  
+  .user-profile {
+    font-size: 22px;
+  }
+  
+  .dropdown-panel {
+    width: calc(100vw - 20px);
+    right: -5px;
+  }
+>>>>>>> 0463ed275594b80282a9427434dd5d838d3e1b51
+}
+=======
+.dropdown-divider {
+  height: 1px;
+  margin: 8px 0;
+  background-color: #dee2e6;
+}
+
+.dark .dropdown-divider {
+  background-color: #495057;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .admin-navbar {
+    padding: 0 15px;
+  }
+
+  .navbar-right {
+    gap: 10px;
+  }
+
+  .nav-icon {
+    font-size: 18px;
+    padding: 6px;
+  }
+
+  .dropdown-panel {
+    width: 280px;
+    right: -10px;
+  }
+}
+
+@media (max-width: 576px) {
+  .admin-navbar {
+    padding: 0 10px;
+  }
+
+  .navbar-right {
+    gap: 8px;
+  }
+
+  .nav-icon {
+    font-size: 16px;
+    padding: 5px;
+  }
+
+  .user-profile {
+    font-size: 22px;
+  }
+
+  .dropdown-panel {
+    width: calc(100vw - 20px);
+    right: -5px;
+  }
+}
+=======
+/* Responsive Design */
+@media (max-width: 768px) {
+  .admin-navbar {
+    padding: 0 15px;
+  }
+  
+  .navbar-right {
+    gap: 10px;
+  }
+  
+  .nav-icon {
+    font-size: 18px;
+    padding: 6px;
+  }
+  
+  .dropdown-panel {
+    width: 280px;
+    right: -10px;
+  }
+}
+
+@media (max-width: 576px) {
+  .admin-navbar {
+    padding: 0 10px;
+  }
+  
+  .navbar-right {
+    gap: 8px;
+  }
+  
+  .nav-icon {
+    font-size: 16px;
+    padding: 5px;
+  }
+  
+  .user-profile {
+    font-size: 22px;
+  }
+  
+  .dropdown-panel {
+    width: calc(100vw - 20px);
+    right: -5px;
+  }
+>>>>>>> 0463ed275594b80282a9427434dd5d838d3e1b51
+}
