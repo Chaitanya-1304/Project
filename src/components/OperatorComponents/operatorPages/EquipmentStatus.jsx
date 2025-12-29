@@ -411,7 +411,7 @@ const EquipmentStatus = () => {
                   <XAxis dataKey="time" />
                   <YAxis />
                   <Tooltip />
-                  <Area type="monotone" dataKey="temperature" stroke="#ff6b6b" fillOpacity={1} fill="url(#temperatureGradient)" />
+                  <Area type="monotone" dataKey="temperature" stroke="#ff6b6b" fillOpacity={1} fill="url(#temperatureGradient)" isAnimationActive={false} />
                 </AreaChart>
               </ResponsiveContainer>
             </div>
@@ -438,7 +438,7 @@ const EquipmentStatus = () => {
                   <XAxis dataKey="time" />
                   <YAxis />
                   <Tooltip />
-                  <Area type="monotone" dataKey="vibration" stroke="#4ecdc4" fillOpacity={1} fill="url(#vibrationGradient)" />
+                  <Area type="monotone" dataKey="vibration" stroke="#4ecdc4" fillOpacity={1} fill="url(#vibrationGradient)" isAnimationActive={false} />
                 </AreaChart>
               </ResponsiveContainer>
             </div>
@@ -465,7 +465,7 @@ const EquipmentStatus = () => {
                   <XAxis dataKey="time" />
                   <YAxis />
                   <Tooltip />
-                  <Area type="monotone" dataKey="load" stroke="#51cf66" fillOpacity={1} fill="url(#loadGradient)" />
+                  <Area type="monotone" dataKey="load" stroke="#51cf66" fillOpacity={1} fill="url(#loadGradient)" isAnimationActive={false} />
                 </AreaChart>
               </ResponsiveContainer>
             </div>
